@@ -56,6 +56,8 @@
 		<meta id="collection-2" property="belongs-to-collection">The BBC’s 100 Greatest British Novels (2015)</meta>
 		<meta property="collection-type" refines="#collection-2">set</meta>
 		<meta property="group-position" refines="#collection-2">60</meta>
+		<meta id="collection-3" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-3">set</meta>
 		<meta property="schema:abstract">A young man from a working-class English coal miner’s family struggles to reconcile romantic and familial love.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;Sons and Lovers&lt;/i&gt;, a story of working-class England, is &lt;a href="https://standardebooks.org/ebooks/d-h-lawrence"&gt;D. H. Lawrence’s&lt;/a&gt; third novel. It went through various drafts, and was titled “Paul Morel” until the final draft, before being published and met with an indifferent reaction from contemporary critics. Modern critics now consider it to be D. H. Lawrence’s masterpiece, with the Modern Library placing it ninth in its “100 Best English-Language Novels of the 20th Century.”&lt;/p&gt;
